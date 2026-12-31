@@ -1,0 +1,87 @@
+{
+  "kicker": "Solve for a",
+  "seed": 8,
+  "hold": 3.5,
+  "music": {"file":"math-audio-2.mp3"},
+  "steps": [
+    {"math": "@a8^{@xa} @p+ [b:18]^{@ya} = @k2@d*[c:27]^{@za}", "caption": "What number is <i>a</i>?", "pause": 1.8},
+    {"math": "@1\\frac{@a8^{@xa}}{[c>e:27]^{@{z>s}a}} @p+ @1\\frac{[b:18]^{@ya}}{[c>f:27]^{@{z>t}a}} = @1\\frac{@k2@d*\\cancel{[c:27]^{@za}}}{\\cancel{[c:27]^{@za}}}", "caption": "Divide every term<br/>by 27<sup>a</sup>.", "pause": 2.0, "stamp": ["1"]},
+    {"note": "Try it with 2 and 5", "kicker": "Side note, with made-up numbers", "aside": true, "math": "\\frac{2^{3}}{5^{3}} = \\frac{2*2*2}{5*5*5} = (\\frac{2}{5})^{3}", "caption": "Same power top and<br/>bottom? Share it.", "pause": 2.2},
+    {"math": "@4(@g\\frac{@a8}{[e:27]})^{@{xs>x}a} @p+ @4(@h\\frac{[b:18]}{[f:27]})^{@{yt>y}a} = @k2", "caption": "So each fraction gets<br/>one shared power.", "pause": 1.8, "stamp": ["gh", "4"]},
+    {"math": "@g\\frac{@a8}{[e:27]} = \\frac{2*2*2}{3*3*3} = [u:(\\frac{2}{3})]^{@v3}", "caption": "Break 8 and 27<br/>into factors.", "pause": 1.8},
+    {"math": "@h\\frac{[b:18]}{[f:27]} = \\frac{2*\\cancel{9}}{3*\\cancel{9}} = [w:\\frac{2}{3}]", "caption": "18 and 27 both<br/>divide by 9.", "pause": 1.8},
+    {"math": "@5([u:(\\frac{2}{3})]^{@v3})^{@xa} @p+ @6([w:\\frac{2}{3}])^{@ya} = @k2", "caption": "Put both back in.<br/>Now it’s all ⅔.", "pause": 2.0, "stamp": ["56"]},
+    {"note": "Try it with a 5", "kicker": "Side note, with made-up numbers", "aside": true, "math": "(5^{2})^{3} = 5^{2}*5^{2}*5^{2} = 5^{6}", "caption": "A power of a power?<br/>Multiply them: 2 × 3 = 6.", "pause": 2.0},
+    {"kicker": "Side note, with made-up numbers", "aside": true, "math": "(5^{3})^{2} = 5^{3}*5^{3} = 5^{6}", "caption": "Swap the powers and<br/>you get the same answer.", "pause": 2.2},
+    {"math": "@5([u:(\\frac{2}{3})]^{@xa})^{@v3} @p+ [w:(\\frac{2}{3})]^{@ya} = @k2", "caption": "So we can swap<br/>the 3 and the <i>a</i>.", "pause": 1.8},
+    {"math": "@9x = [uw>Q:(\\frac{2}{3})]^{@{xy>J}a}", "caption": "That bracket appears<br/>twice. Call it <i>x</i>.", "pause": 1.6, "stamp": ["9"]},
+    {"math": "@{ux>i}x^{@v3} @p+ @{wy>l}x = @k2", "caption": "Much friendlier.", "pause": 1.6},
+    {"math": "@ix^{@v3} @p+ @lx @m- @k2 = @O0", "caption": "Take 2 from<br/>both sides.", "pause": 1.6, "stamp": ["mO"]},
+    {"math": "@{i>A}1^{@v3} @p+ @{l>B}1 @m- @k2 = @O0 ~", "caption": "Try an easy number:<br/><i>x</i> = 1. It works!", "pause": 1.8},
+    {"math": "(@Cx @D- @E1)[K:(x^{2} + x + 2)] = @O0", "caption": "If <i>x</i> = 1 works, then<br/>(<i>x</i> − 1) is a factor.", "pause": 1.8},
+    {"math": "@Cx[K:([L:x^{2} + x + 2])] @D- @E1[K:([L:x^{2} + x + 2])]", "caption": "Check it: multiply by <i>x</i>,<br/>then by −1.", "pause": 1.6},
+    {"math": "[R:x^{3}] + \\cancel{x^{2}} + [T:2x] - \\cancel{x^{2}} @U- @Vx @W- @X2", "caption": "Open the brackets.<br/>The <i>x</i><sup>2</sup> terms cancel.", "pause": 1.6},
+    {"math": "= [R:x^{3}] + @{TUV>T}x @W- @X2 ~", "caption": "2<i>x</i> − <i>x</i> is just <i>x</i>.<br/>It matches.", "pause": 1.8},
+    {"math": "[L:x^{2} + x + 2] > 2", "caption": "<i>x</i> is a power of ⅔, so it’s<br/>positive. This is never 0.", "pause": 2.0},
+    {"math": "@Cx @D- @E1 = @O0", "caption": "So the other bracket<br/>must be 0.", "pause": 1.4},
+    {"math": "@Cx = @{DEO>E}1", "caption": "Add 1 to both sides.", "pause": 1.6},
+    {"math": "[C>Z:(\\frac{2}{3})]^{@{C>Y}a} = @E1", "caption": "Swap <i>x</i> back for what<br/>it stood for.", "pause": 2.0},
+    {"note": "Try it with a 5", "kicker": "Side note, with made-up numbers", "aside": true, "math": "\\frac{5^{3}}{5^{3}} = 5^{3-3} = 5^{0} = 1", "caption": "Dividing subtracts powers.<br/>So a power of 0 gives 1.", "pause": 2.2},
+    {"math": "@Ya = 0", "caption": "No other power<br/>of ⅔ gives 1.", "box": true, "size": 1.25, "pause": 1.8},
+    {"math": "[M:8^{0}] @N+ [P:18^{0}] = @I2@8*[7:27^{0}]", "caption": "Check it in the<br/>original equation.", "pause": 1.0},
+    {"math": "@M1 @N+ @P1 = @I2@8*@71 ~", "caption": "Both sides are 2.<br/>Solved."}
+  ],
+  "verify": {
+    "symbol": "a",
+    "equation": [
+      "8**a + 18**a",
+      "2*27**a"
+    ],
+    "solution": "0",
+    "identities": [
+      [
+        "Rational(2**3, 5**3)",
+        "Rational(2,5)**3"
+      ],
+      [
+        "8**a/27**a + 18**a/27**a",
+        "Rational(8,27)**a + Rational(18,27)**a"
+      ],
+      [
+        "Rational(8,27)",
+        "Rational(2,3)**3"
+      ],
+      [
+        "Rational(18,27)",
+        "Rational(2,3)"
+      ],
+      [
+        "(5**2)**3",
+        "5**6"
+      ],
+      [
+        "(5**3)**2",
+        "5**6"
+      ],
+      [
+        "Rational(8,27)**a",
+        "(Rational(2,3)**a)**3"
+      ],
+      [
+        "(x - 1)*(x**2 + x + 2)",
+        "x**3 + x**2 + 2*x - x**2 - x - 2"
+      ],
+      [
+        "(x - 1)*(x**2 + x + 2)",
+        "x*(x**2 + x + 2) - 1*(x**2 + x + 2)"
+      ],
+      [
+        "(x - 1)*(x**2 + x + 2)",
+        "x**3 + x - 2"
+      ]
+    ],
+    "no_real_roots": [
+      "x**2 + x + 2"
+    ]
+  }
+}

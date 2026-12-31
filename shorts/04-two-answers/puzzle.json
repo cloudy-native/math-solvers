@@ -1,0 +1,37 @@
+{
+  "kicker": "Solve for x",
+  "seed": 44,
+  "hold": 3.5,
+  "music": {"file":"math-audio-2.mp3"},
+  "steps": [
+    {"math": "@xx^{@s2} = @f5@yx", "caption": "What is <i>x</i>?<br/>Hint: it’s not just 5.", "pause": 2},
+    {"trap": true, "math": "\\frac{@{x>1}x^{@{s>2}2}}{@6x} = \\frac{@{f>3}5@{y>4}x}{@6x} !", "caption": "Don’t divide by <i>x</i>.<br/>It could be 0.", "pause": 2, "stamp": ["6"]},
+    {"math": "@xx^{@s2} @m- @f5@yx = @z0", "caption": "Instead, take 5<i>x</i><br/>from both sides.", "pause": 1.6, "stamp": ["mz"]},
+    {"math": "@{x>a}x*@{s>b}x @m- @f5*@yx = @z0", "caption": "Write it out in full.<br/>Both parts have an <i>x</i>.", "pause": 1.6},
+    {"math": "@{ay>g}x@P([b>h:x] @m- @f5) = @z0", "caption": "Pull the shared <i>x</i><br/>out to the front.", "pause": 1.9, "stamp": ["P"]},
+    {"math": "7*0 = 0", "caption": "Two things multiply to 0?<br/>One of them must be 0.", "pause": 1.9, "note": "Say the parts are 7 and 0", "kicker": "Side note, with made-up numbers", "aside": true},
+    {"math": "@gx = @z0", "caption": "So either the<br/>first <i>x</i> is 0…", "box": true, "size": 1.1, "pause": 1.8},
+    {"math": "@hx @m- @f5 = @z0", "caption": "…or the bracket is 0.", "pause": 1.6},
+    {"math": "@hx = @{mfz>f}5", "caption": "Add 5 to both sides.", "box": true, "size": 1.1, "pause": 1.8},
+    {"math": "@{z>7}0^{2} = 0 = 5*@{z>7}0 ~", "caption": "Check 0. It works.", "pause": 1.6},
+    {"math": "@{f>8}5^{2} = 25 = 5*@{f>8}5 ~", "caption": "Check 5. It works too.<br/>Two answers."}
+  ],
+  "verify": {
+    "symbol": "x",
+    "equation": [
+      "x**2",
+      "5*x"
+    ],
+    "solution": [
+      "0",
+      "5"
+    ],
+    "complete": true,
+    "identities": [
+      [
+        "x**2 - 5*x",
+        "x*(x - 5)"
+      ]
+    ]
+  }
+}

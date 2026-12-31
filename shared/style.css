@@ -1,0 +1,18 @@
+@font-face { font-family: 'SG'; src: url('fonts/space-grotesk-latin-500-normal.woff2') format('woff2'); font-weight: 500; }
+@font-face { font-family: 'SG'; src: url('fonts/space-grotesk-latin-700-normal.woff2') format('woff2'); font-weight: 700; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #f3f1ea; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: 'SG', sans-serif; }
+#gl { position: absolute; left: 0; top: 620px; width: 1080px; height: 1300px; }
+/* The puzzle stays here for the whole video */
+.challenge { position: absolute; left: 0; top: 0; width: 1080px; height: 360px; background: #18246b; }
+.ask { position: absolute; left: 90px; top: 112px; font-weight: 500; font-size: 40px; line-height: 48px; color: #ffc83d; }
+.eq { position: absolute; left: 90px; top: 176px; fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; }
+/* The current step */
+.band { position: absolute; left: 0; top: 360px; width: 1080px; height: 260px; background: #2c3fae; color: #fff; }
+.cap { position: absolute; left: 90px; right: 50px; top: 24px; font-weight: 700; font-size: 66px; line-height: 74px; letter-spacing: -0.03em; opacity: 0; }
+.kicker { font-weight: 500; font-size: 36px; line-height: 44px; letter-spacing: 0; margin-bottom: 6px; color: #d3dbff; }
+.aside .kicker { color: #a6f2c1; }
+.trap .kicker { color: #ffc0b5; }
+#s0 { opacity: 1; }
+.cap sup { font-size: 0.6em; line-height: 0; vertical-align: 0.6em; }

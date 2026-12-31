@@ -1,0 +1,44 @@
+{
+  "kicker": "Solve for x",
+  "seed": 31,
+  "hold": 3.5,
+  "music": {"file": "math-audio-1.mp3"},
+  "steps": [
+    {"math": "[a:\\sqrt{[g:9]}] @p+ [b:\\sqrt{[h:16]}] = @q\\sqrt{@xx}", "caption": "What is <i>x</i>?<br/>Hint: it’s not 25.", "pause": 2},
+    {"math": "3*3 = 9", "caption": "9 dots make a square.<br/>3 rows of 3.", "pause": 1.8, "note": "What is the root of 9?", "aside": true, "dots": 3},
+    {"math": "[a:\\sqrt{9}] = @{a>c}3", "caption": "The root is the side<br/>of that square: 3.", "pause": 1.6, "result": "c", "side": 1},
+    {"math": "[b:\\sqrt{16}] = @{b>d}4", "caption": "16 dots make a 4 by 4<br/>square. So the root is 4.", "pause": 1.6, "result": "d", "dots": 4, "side": 3},
+    {"math": "@c3 @p+ @d4 = @q\\sqrt{@xx}", "caption": "Put both back in.", "pause": 1.6},
+    {"math": "@{cpd>s}7 = @q\\sqrt{@xx}", "caption": "Add them up.", "pause": 1.6},
+    {"math": "@s7^{@t2} = @m(@q\\sqrt{@xx})^{@n2}", "caption": "Square both sides.<br/>That undoes the root.", "pause": 1.6, "stamp": ["m", "tn"]},
+    {"math": "[st>f:49] = @xx", "caption": "The square cancels the root.<br/>And 7 × 7 is 49.", "pause": 1.6, "cancel": [["mq", "n"]], "dots": 7},
+    {"math": "@xx = [f:49]", "caption": "Flip it round.", "box": true, "size": 1.25, "pause": 1.8},
+    {"math": "@c3 @p+ @d4 = @s7 = \\sqrt{[f:49]} ~", "caption": "Check it. Both<br/>sides are 7.", "pause": 2},
+    {"trap": true, "math": "[a:\\sqrt{9}] @p+ [b:\\sqrt{16}] = \\sqrt{[gh:25]} !", "caption": "The root of 25 is 5,<br/>but we need 7."}
+  ],
+  "verify": {
+    "symbol": "x",
+    "equation": [
+      "sqrt(9) + sqrt(16)",
+      "sqrt(x)"
+    ],
+    "solution": "49",
+    "complete": true,
+    "identities": [
+      [
+        "sqrt(9)+sqrt(16)",
+        "7"
+      ],
+      [
+        "sqrt(9+16)",
+        "5"
+      ]
+    ],
+    "wrong": [
+      [
+        "sqrt(9) + sqrt(16)",
+        "sqrt(25)"
+      ]
+    ]
+  }
+}

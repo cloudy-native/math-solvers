@@ -1,0 +1,19 @@
+{
+  "name": "math-solvers",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun tools/build.mjs",
+    "shuffle-music": "bun tools/shuffle-music.mjs",
+    "verify": "python3 tools/verify.py",
+    "preview:01": "cd shorts/01-powers && bunx hyperframes preview",
+    "preview:02": "cd shorts/02-doubling && bunx hyperframes preview",
+    "preview:03": "cd shorts/03-roots && bunx hyperframes preview",
+    "preview:04": "cd shorts/04-two-answers && bunx hyperframes preview",
+    "preview:05": "cd shorts/05-fractions && bunx hyperframes preview",
+    "preview:06": "cd shorts/06-four-to-eight && bunx hyperframes preview",
+    "preview:07": "cd shorts/07-half && bunx hyperframes preview",
+    "render": "bun tools/render.mjs"
+  },
+  "devDependencies": { "hyperframes": "0.10.84", "three": "0.187.0" }
+}

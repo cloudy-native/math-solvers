@@ -1,0 +1,44 @@
+{
+  "kicker": "Solve for x",
+  "seed": 66,
+  "hold": 3.5,
+  "music": {"file":"math-audio-1.mp3"},
+  "steps": [
+    {"math": "@a4^{@xx} = @b8", "caption": "What is <i>x</i>?<br/>Hint: it’s not 2.", "pause": 2},
+    {"trap": true, "math": "@{a>1}4^{@{x>2}2} = @{b>3}8 !", "caption": "4<sup>2</sup> means 4 × 4.<br/>That’s 16, not 8.", "pause": 2},
+    {"math": "@a4 = 2*2 = @c2^{@d2}", "caption": "Write 4 as<br/>a power of 2.", "pause": 1.6, "dots": 2},
+    {"math": "@b8 = 2*2*2 = @e2^{@f3}", "caption": "Write 8 as<br/>a power of 2.", "pause": 1.6, "dots": [4, 2]},
+    {"math": "@P(@c2^{@d2})^{@xx} = @e2^{@f3}", "caption": "Put both back in.", "pause": 1.9, "stamp": ["P"]},
+    {"math": "(5^{2})^{3} = 5^{2}*5^{2}*5^{2} = 5^{6}", "caption": "A power of a power?<br/>Multiply them: 2 × 3 = 6.", "pause": 2, "note": "Try it with a 5", "kicker": "Side note, with made-up numbers", "aside": true},
+    {"math": "@c2^{@d2@xx} = @e2^{@f3}", "caption": "So 2 times <i>x</i><br/>is 2<i>x</i>.", "pause": 1.6},
+    {"math": "@d2@xx = @f3", "caption": "Same base on both sides?<br/>Drop it. The powers match.", "pause": 1.6, "cancel": [["c", "e"]]},
+    {"math": "@G\\frac{\\cancel{@d2}@xx}{\\cancel{@H2}} = @g\\frac{@f3}{@h2}", "caption": "Divide both<br/>sides by 2.", "pause": 1.6, "stamp": ["Gg", "Hh"]},
+    {"math": "@xx = @g\\frac{@f3}{@h2}", "caption": "One and a half.", "box": true, "size": 1.1, "pause": 2},
+    {"math": "4^{\\frac{1}{2}}*4^{\\frac{1}{2}} = 4^{1}", "caption": "Two half powers make 4.<br/>So a half power is the root.", "pause": 2, "note": "What is a half power?", "aside": true, "dots": 2, "lit": 2},
+    {"math": "4^{1}*4^{\\frac{1}{2}} = 4*2 = 8 ~", "caption": "Check: a whole power<br/>times a half power."}
+  ],
+  "verify": {
+    "symbol": "x",
+    "equation": [
+      "4**x",
+      "8"
+    ],
+    "solution": "Rational(3,2)",
+    "identities": [
+      [
+        "4**x",
+        "2**(2*x)"
+      ],
+      [
+        "4*4**Rational(1,2)",
+        "8"
+      ]
+    ],
+    "wrong": [
+      [
+        "4**2",
+        "8"
+      ]
+    ]
+  }
+}
